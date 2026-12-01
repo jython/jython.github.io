@@ -3,41 +3,26 @@ title: Downloads
 ---
 
 ## Current Version
-The current version of Jython is 2.7.4.
+The current version of Jython is 2.7.5.
 It can be applied:
 - By downloading the
-  [Jython Installer](https://github.com/jython/jython/releases/download/v2.7.4/jython-installer-2.7.4.jar).
+  [Jython Installer](https://github.com/jython/jython/releases/download/v2.7.5/jython-installer-2.7.5.jar).
   Use this to install Jython as an application locally.
   For information on installing see [Installation](installation).
-- As a [dependency in your build](https://central.sonatype.com/artifact/org.python/jython-slim/2.7.4).
+- As a [dependency in your build](https://central.sonatype.com/artifact/org.python/jython-slim/2.7.5).
   Embed Jython in a Java application using the snippet provided for your preferred build tool.
 - As the
-  [Jython Standalone JAR](https://github.com/jython/jython/releases/download/v2.7.4/jython-standalone-2.7.4.jar).
+  [Jython Standalone JAR](https://github.com/jython/jython/releases/download/v2.7.5/jython-standalone-2.7.5.jar).
   Download this to run Jython without installing, or as a JAR on the class path of a Java application.
   Some users cite this as
-  [a dependency](https://central.sonatype.com/artifact/org.python/jython-standalone/2.7.4).
+  [a dependency](https://central.sonatype.com/artifact/org.python/jython-standalone/2.7.5).
 
 The installer and standalone JAR are distributed as a
-[GitHub Release](https://github.com/jython/jython/releases/tag/v2.7.4).
-
-
-This version is supported on Java 8 (minimum) and 11.
-
-
-## Current Release Candidate
-
-A candidate 2.7.5 is available (Jython 2.7.5rc2).
-It can be applied:
-- Using the [Jython Installer](https://github.com/jython/jython/releases/download/v2.7.5rc2/jython-installer-2.7.5rc2.jar).
-- As a [dependency in your build](https://central.sonatype.com/artifact/org.python/jython-slim/2.7.5rc2).
-- As the [Jython Standalone JAR](https://github.com/jython/jython/releases/download/v2.7.5rc2/jython-standalone-2.7.5rc2.jar).
-
-The installer and standalone JAR are distributed as a
-[GitHub Release](https://github.com/jython/jython/releases/tag/v2.7.5rc2).
+[GitHub Release](https://github.com/jython/jython/releases/tag/v2.7.5).
 
 This version is supported on Java 8 (minimum), 11, 17 and 25.
 
-A build from the repository will identify as Jython 2.7.5rc3-something.
+A build from the repository will identify as Jython 2.7.6a-something.
 
 
 ## Previous Versions
