@@ -4,6 +4,15 @@ title: News
 
 ## News
 
+### Jython 2.7.5 release (v2.7.5 November 2026)
+
+A new full release is now available for Jython 2.7.5
+at [GitHub](https://github.com/jython/jython/releases#release-v2.7.5)
+and [Maven Central](https://central.sonatype.com/search?q=jython&namespace=org.python).
+This version now supports Java 25.
+See [NEWS](https://github.com/jython/jython/blob/v2.7.5/NEWS)
+for bugs fixed and features added.
+
 ### Jython 2.7.5 second release candidate (v2.7.5rc2 November 2026)
 
 A second release candidate is now available for Jython 2.7.5 at
